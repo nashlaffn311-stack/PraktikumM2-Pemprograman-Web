@@ -1,0 +1,16 @@
+<?php
+function cetak($arr): void {
+    for ($x = 0; $x < count($arr); $x++) {
+        echo "Nama: $arr[$x] <br>";
+    }
+}
+
+$nama = array("Andi", "Budi", "Cecep");
+cetak($nama);
+
+//Menghapus elemen menggunakan array_splice
+echo "Setelah menghapus elemen pertama menggunakan array_splice <br>";
+array_splice($nama, 0, 2);
+
+cetak($nama);
+?>
